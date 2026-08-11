@@ -1,0 +1,11 @@
+body{
+    background-color: black;
+    margin: 0;
+}
+
+.gallery{
+    justify-content: baseline;
+    flex: auto;
+    margin: 100px;
+
+}
